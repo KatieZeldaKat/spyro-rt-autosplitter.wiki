@@ -1,6 +1,6 @@
 LiveSplit has a GUI to edit settings, but LiveSplit One platforms currently do not. The only way to edit settings for these is to edit them in the `.lss` file directly. This serves as a guide to add/change settings manually.
 
-`.lss` files are XML files. It is recommended to use software which can make this look more "pretty," such as using [VSCodium](https://vscodium.com/) with the [Pretty XML](https://github.com/pmahend1/prettyxml) extension.
+`.lss` files are XML files. It is recommended to use software which can make this look more "pretty," such as using [VSCodium](https://vscodium.com/) with the [XML](https://github.com/redhat-developer/vscode-xml) extension.
 
 # `<AutoSplitterSettings />`
 
